@@ -1,13 +1,5 @@
 # 🐉 Torre do Conhecimento – Jogo de Matrizes (Console)
 
-## 🎯 Visão geral
-
-Um jogo de perguntas sobre matrizes com ambientação fantástica, ideal para console em Python. Você inicia com **3 vidas** e vai acumulando **pontos** ao responder corretamente. Respostas erradas custam vidas — e quando todas se vão, o jogo acaba.
-
-- **Pontos iniciais**: 0  
-- **Vidas iniciais**: 3  
-- **Opções válidas**: `"A", "a", "B", "b", "C", "c", "D", "d"`
-
 ## ✨ Enredo
 
 Você é teletransportado até a Torre do Conhecimento, guardada por Merlin e desafiada por uma coruja falante. Cada andar apresenta enigmas sobre matrizes (triangular superior/inferior, quadrada, retangular, matriz zero etc.). Responda corretamente para ganhar pontos — acerte todas, avance nos andares; erre demais e... o dragão de Merlin estará à sua espera!
